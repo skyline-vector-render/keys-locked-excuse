@@ -1,3 +1,5 @@
+"""Write the keys' one-sentence excuse to /output/entry.txt."""
+
 import os
 
 SENTENCE = (
